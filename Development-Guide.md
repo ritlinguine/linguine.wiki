@@ -1,5 +1,3 @@
-<b>NOTE:</b> Please see [this page](https://github.com/ritlinguine/linguine) for Linguine's current version.
-
 ## Development Guide
 
 This is a guide for adding new functionality to Linguine!
@@ -31,7 +29,7 @@ The default corpora that new users will see when logging in for the first time a
       sudo service linguine-node restart
   ```
 
-**NOTE:** Users that have logged into Linguine before will not see new corpora automatically. Their accounts must be removed from the database in order for them to see changes. This can be done with the following set of commands (<b>before Step 4</b>), but make sure the user has copies of the corpora they updated, as all corpora and analyses associated with the user will be deleted.
+**NOTE:** Users that have logged into Linguine before will not see new corpora automatically. Their accounts must be removed from the database in order for them to see changes. This can be done with the following set of commands (**before Step 4**), but make sure the user has copies of the corpora they updated, as all corpora and analyses associated with the user will be deleted.
 
 ``` bash
     mongo

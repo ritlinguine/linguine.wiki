@@ -1,17 +1,15 @@
-<b>NOTE:</b> Please see [this page](https://github.com/ritlinguine/linguine) for Linguine's current version.
-
 ## Linguine - Natural Language Processing Education
 
-This wiki serves to describe the setup, deployment, and usage of the linguine application. Drop us an issue if you believe the docs could use improvement!
+This wiki serves to describe the setup, deployment, and usage of the Linguine application. Drop us an issue if you believe the docs could use improvement!
 
 ## Usage
 
-If you are a student looking for help using linguine, [take a look at the usage section](https://github.com/Pastafarians/linguine/wiki/User-Documentation) of this documentation. There is also a [quick reference guide](https://github.com/Pastafarians/linguine/wiki/Quick-Reference-Guide) for any student who is looking to quickly use linguine.
+If you are a student looking for help using Linguine, [take a look at the usage section](https://github.com/ritlinguine/linguine/wiki/User-Documentation) of this documentation. There is also a [quick reference guide](https://github.com/ritlinguine/linguine/wiki/Quick-Reference-Guide) for any student who is looking to quickly use Linguine.
 
 ## Setup/Deployment
 
-* In order to deploy to a local machine for development and testing, [follow this guide.](https://github.com/Pastafarians/linguine/wiki/Local-Project-Setup)
-* For Deployment to a production server, [take a look at this guide.](https://github.com/Pastafarians/linguine/wiki/Deployment)
+* In order to deploy to a local machine for development and testing, follow [this guide](https://github.com/ritlinguine/linguine/wiki/Local-Project-Setup).
+* For deployment to a production server, take a look at [this guide](https://github.com/ritlinguine/linguine/wiki/Deployment).
 
 #### Setup Prerequisites
 
@@ -26,13 +24,11 @@ Make sure these are installed before moving forward:
 
 Pull requests require review by two developers to ensure quality and accuracy of contributions.
 
-<b>NOTE:</b> Please see [this page](https://github.com/ritlinguine/linguine) for Linguine's current version.
+**NOTE:** Please see [this page](https://github.com/ritlinguine/linguine) for Linguine's current version.
 
-Please list any issues in docs or code with relevant tags under the current [linguine issue tracking repository found here](https://github.com/ritlinguine/linguine/issues).
+Please list any issues in docs or code with relevant tags under the current [Linguine issue tracking repository found here](https://github.com/ritlinguine/linguine/issues).
 
 ## Prior Development Team (Fall 2015 - Spring 2016)
-
-<b>NOTE:</b> Please see [this page](https://github.com/ritlinguine/linguine) for updated contact information.
 
 * Justin Peterson [@jmp3833](https://github.com/jmp3833)
 * Keegan Parrotte [@kmp3325](https://github.com/kmp3325)
