@@ -3,7 +3,7 @@
 Stanford CoreNLP Pywrapper is a project that encapsulates Stanford CoreNLP's API and interfaces with it using a Python client, calling directly to the Java API functions. Java 8 is required for full functionality. 
 
 1. Clone the repository [here](https://github.com/ritlinguine/stanford_corenlp_pywrapper).
-2. ``` into the cloned project directory
+2. `cd` into the cloned project directory
 3. execute `pip install --upgrade .` This will install the pip package in the current working directory, `.`
 
 ## Making Changes to Stanford CoreNLP Pywrapper
