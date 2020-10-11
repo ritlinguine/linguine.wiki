@@ -1,16 +1,12 @@
 ## Linguine - Natural Language Processing Education
 
-This wiki serves to describe the usage of the Linguine application. Drop us an issue if you believe the docs could use improvement!
+This wiki serves to describe the usage of the Linguine application.
 
 ## Usage
 
-If you are a student looking for help using Linguine, [take a look at the usage section](https://github.com/ritlinguine/linguine/wiki/User-Documentation) of this documentation. There is also a [quick reference guide](https://github.com/ritlinguine/linguine/wiki/Quick-Reference-Guide) for any student who is looking to quickly use Linguine.
+If you are a student looking for help using Linguine, read the [User Documentation](https://github.com/ritlinguine/linguine/wiki/User-Documentation). There is also the [Quick Reference Guide](https://github.com/ritlinguine/linguine/wiki/Quick-Reference-Guide) for any student who is looking to quickly use Linguine.
 
-## Contributing to Linguine
-
-**NOTE:** Please see [this page](https://github.com/ritlinguine/linguine) for Linguine's current version.
-
-Please list any issues in docs or code with relevant tags under the current [Linguine issue tracking repository found here](https://github.com/ritlinguine/linguine/issues).
+Please report any problems or suggest any improvements in documentation or the application itself with relevant tags under the current [Issues](https://github.com/ritlinguine/linguine/issues) page.
 
 ## Prior Development Team (Fall 2015 - Spring 2016)
 
