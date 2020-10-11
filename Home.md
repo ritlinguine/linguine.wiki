@@ -8,6 +8,10 @@ If you are a student looking for help using Linguine, read the [User Documentati
 
 Please report any problems or suggest any improvements in documentation or the application itself with relevant tags under the current [Issues](https://github.com/ritlinguine/linguine/issues) page.
 
+## Publications
+
+Alm, Cecilia O., Meyers, Benjamin S., and Prud'hommeaux, Emily. 2017. [An Analysis and Visualization Tool for Case Study Learning of Linguistic Concepts](https://www.aclweb.org/anthology/D17-2003/). Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP).
+
 ## Prior Development Team (Fall 2015 - Spring 2016)
 
 * Justin Peterson [@jmp3833](https://github.com/jmp3833)
