@@ -28,6 +28,6 @@ Alm, Cecilia O., Meyers, Benjamin S., and Prud'hommeaux, Emily. 2017. [An Analys
 - Fall 2014 - Spring 2015 ([Rigatoni](https://github.com/rigatoni))
   - Dan Lavoie ([@danrlavoie](https://github.com/danrlavoie))
   - Peter Mikitsh ([@petermikitsh](https://github.com/petermikitsh))
-  - Kristen Mills ([@](https://github.com/kristenmills))
+  - Kristen Mills ([@kristenmills](https://github.com/kristenmills))
   - Mike Wideman ([@mikewideman](https://github.com/mikewideman))
   - ? ([@carlyjb](https://github.com/carlyjb))
