@@ -14,20 +14,20 @@ Alm, Cecilia O., Meyers, Benjamin S., and Prud'hommeaux, Emily. 2017. [An Analys
 
 ## Development Team
 
-* Fall 2020 - present
-  * Matthew Peeks ([@Peeks1](https://github.com/Peeks1))
-* Fall 2018 - Fall 2020
-  * Alex Hedges ([@aphedges](https://github.com/aphedges))
-* Fall 2016 - Fall 2018
-  * Benjamin Meyers ([@meyersbs](https://github.com/meyersbs))
-* Fall 2015 - Spring 2016 ([Pastafarians](https://github.com/Pastafarians))
-  * Danielle Gonzalez ([@DanielleGonzalez](https://github.com/daniellegonzalez))
-  * Keegan Parrotte ([@kmp3325](https://github.com/kmp3325))
-  * Justin Peterson ([@jmp3833](https://github.com/jmp3833))
-  * Jeremy Vasta ([@vastaj](https://github.com/vastaj))
-* Fall 2014 - Spring 2015 ([Rigatoni](https://github.com/rigatoni))
-  * Dan Lavoie ([@danrlavoie](https://github.com/danrlavoie))
-  * Peter Mikitsh ([@petermikitsh](https://github.com/petermikitsh))
-  * Kristen Mills ([@](https://github.com/kristenmills))
-  * Mike Wideman ([@mikewideman](https://github.com/mikewideman))
-  * ? ([@carlyjb](https://github.com/carlyjb))
+- Fall 2020 - present
+  - Matthew Peeks ([@Peeks1](https://github.com/Peeks1))
+- Fall 2018 - Fall 2020
+  - Alex Hedges ([@aphedges](https://github.com/aphedges))
+- Fall 2016 - Fall 2018
+  - Benjamin Meyers ([@meyersbs](https://github.com/meyersbs))
+- Fall 2015 - Spring 2016 ([Pastafarians](https://github.com/Pastafarians))
+  - Danielle Gonzalez ([@DanielleGonzalez](https://github.com/daniellegonzalez))
+  - Keegan Parrotte ([@kmp3325](https://github.com/kmp3325))
+  - Justin Peterson ([@jmp3833](https://github.com/jmp3833))
+  - Jeremy Vasta ([@vastaj](https://github.com/vastaj))
+- Fall 2014 - Spring 2015 ([Rigatoni](https://github.com/rigatoni))
+  - Dan Lavoie ([@danrlavoie](https://github.com/danrlavoie))
+  - Peter Mikitsh ([@petermikitsh](https://github.com/petermikitsh))
+  - Kristen Mills ([@](https://github.com/kristenmills))
+  - Mike Wideman ([@mikewideman](https://github.com/mikewideman))
+  - ? ([@carlyjb](https://github.com/carlyjb))
