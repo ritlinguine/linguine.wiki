@@ -1,4 +1,4 @@
-# Logging in
+## Logging in
 
 ![](https://github.com/ritlinguine/linguine/blob/master/images/HomeScreen.PNG)
 
@@ -9,7 +9,7 @@
 - Linguine uses RIT's central authentication system, you cannot authenticate to a specific department domain.
 - If you are already logged in and wish to switch users, click the Tiger logo and select Logout.
 
-# Corpora
+## Corpora
 
 ![](https://github.com/ritlinguine/linguine/blob/master/images/Corpora.PNG) The Corpora page allows you to view and modify text passages that have been uploaded to Linguine for the purpose of analyzing them. These passages are associated with your Linguine account and will not appear for other users. The total amount of disk space allocated for your corpora and your current usage are shown in the bottom right. The first time you log in, several sample passages will be automatically added to your account. You may remove these passages if you wish. ![](https://github.com/ritlinguine/linguine/blob/master/images/Text.PNG)
 
@@ -18,7 +18,7 @@
 - You may add tags to your corpora for ease of searching and organization. Click the blue + sign below the corpus title, enter the tag name, and click Add.
 - To remove an existing tag, click the small X on the tag label.
 
-## Uploading a new corpus
+### Uploading a new corpus
 
 ![](https://github.com/ritlinguine/linguine/blob/master/images/CorpusUpload.PNG)
 
@@ -29,27 +29,27 @@
 5. The file name should appear in the File Upload field.
 6. Click Create Corpus to confirm your selection
 
-# Analysis
+## Analysis
 
 ![](https://github.com/ritlinguine/linguine/blob/master/images/AnalysisIndex.PNG) The Analysis page shows a list of all the analyses you have performed and allows you to create new analyses. Like the Corpora, these analyses are specific to your Linguine account and will not show up for other users. Each analysis shows the name created that analysis, the analysis type, any tokenization or cleanup operations performed, and the date and time the analysis was started. If an analysis is marked 'Incomplete' it has been completed by Linguine yet and will should an ETA indicating when it will most likely be complete.
 
-## Creating a new analysis
+### Creating a new analysis
 
 To start creating a new analysis, click the blue Create Analysis button in the upper left corner. You will be brought to the Select Analysis Type tab.
 
-### Selecting an analysis type
+#### Selecting an analysis type
 
 ![](https://github.com/ritlinguine/linguine/blob/master/images/AnalysisType.PNG) This tab will list all analysis operations currently available within Linguine. If an analysis type is labeled (Stanford CoreNLP) or (Curator), the analysis will use that external tool, running in the RIT NLP server environment. Otherwise, the operation is using libraries built into Linguine itself.
 
 Click on the analysis type you with to perform to select it. You can then either click the blue Next button or the Select Corpora tab to proceed.
 
-### Selecting the corpora
+#### Selecting the corpora
 
 ![](https://github.com/ritlinguine/linguine/blob/master/images/AnalysisCorpora.PNG) This tab will list all corpora uploaded to your account. Click on the corpus you wish to perform the analysis on. Most analyses can only be performed on a single corpus at a time. If the analysis does allow multiple documents, you will be able to select more than one corpus. If you wish to deselect a corpus, click on it again.
 
 Once you can selected the corpus, you can either click the blue Next button or the Select Preprocessing Operations tab to proceed. If you made a mistake earlier, you can return to the Select Analysis tab by clicking the blue Previous button.
 
-### Selecting preprocessing operations
+#### Selecting preprocessing operations
 
 ![](https://github.com/ritlinguine/linguine/blob/master/images/AnalysisPreprocessing.PNG) This tab will list all preprocessing operations available for the analysis type you selected. These are only applicable to analyses that use Linguine's libraries. If no options appear, it is because the operation using an external system that handles preprocessing automatically.
 
@@ -57,7 +57,7 @@ Multiple preprocessing operations can be selected for a single analysis. Once yo
 
 If the analysis you are performing requires a preprocessing step (typically tokenization), you will not be able to create the analysis until an appropriate preprocessing operation has been selected.
 
-## Viewing an analysis
+### Viewing an analysis
 
 You can view the results of a completed analysis by clicking on it in the list. To return to the list, click the Back button in the upper right corner. To delete the results of an analysis, first click the analysis, then click the trash can icon in the upper right corner.
 
@@ -70,6 +70,6 @@ You can view the results of a completed analysis by clicking on it in the list. 
 - Sentiment Analysis: The results will be shown as a parse tree, similar to Part of Speech Tagging. The sentiment for each branch of the parse tree will appear above the node. The sentiment ranges from very negative (--) to very positive (++). A blank sentiment indicates it is neutral. Like Part of Speech Tagging, only one sentence can be displayed at a time.
 - Named Entity Recognition: The results will show the text with all identified named entities highlighted. The Color of the highlight indicates the type of entity. Hovering over the entity with the mouse cursor will also list its type.
 
-### Default View
+#### Default View
 
 ![](https://github.com/ritlinguine/linguine/blob/master/images/AnalysisDefaultView.PNG) Clicking the Default View tab shows the raw data returned from the linguine server. This may be useful if you are looking for detailed results of a specific token or need information not apparent in the visualization. The data is displayed in a collapsible list, organized by sentence. You may also export the results as a JSON file by clicking the blue Download JSON button at the bottom of the page.

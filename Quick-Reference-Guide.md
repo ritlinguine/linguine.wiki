@@ -1,4 +1,4 @@
-# Performing an analysis on a new corpus
+## Performing an analysis on a new corpus
 
 ### 1. Log into Linguine using your RIT username and password
 

@@ -1,4 +1,4 @@
-## Linguine - Natural Language Processing Education
+# Linguine - Natural Language Processing Education
 
 This wiki serves to describe the usage of the Linguine application.
 
