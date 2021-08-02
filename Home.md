@@ -13,8 +13,9 @@ Please report any problems or suggest any improvements in documentation or the a
 Alm, Cecilia O., Meyers, Benjamin S., and Prud'hommeaux, Emily. 2017. [An Analysis and Visualization Tool for Case Study Learning of Linguistic Concepts](https://www.aclweb.org/anthology/D17-2003/). Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP).
 
 ## Development Team
-
-- Fall 2020 - present
+- Spring 2021 - Summer 2021 
+  - Adya Shrivastava 
+- Fall 2020
   - Matthew Peeks ([@Peeks1](https://github.com/Peeks1))
 - Fall 2018 - Fall 2020
   - Alex Hedges ([@aphedges](https://github.com/aphedges))
