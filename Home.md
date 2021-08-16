@@ -14,7 +14,7 @@ Alm, Cecilia O., Meyers, Benjamin S., and Prud'hommeaux, Emily. 2017. [An Analys
 
 ## Development Team
 - Spring 2021 - Summer 2021 
-  - Adya Shrivastava 
+  - Adya Shrivastava ([@adya-shrivastava](https://github.com/adya-shrivastava))
 - Fall 2020
   - Matthew Peeks ([@Peeks1](https://github.com/Peeks1))
 - Fall 2018 - Fall 2020
